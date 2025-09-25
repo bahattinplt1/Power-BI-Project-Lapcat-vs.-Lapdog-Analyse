@@ -101,6 +101,7 @@ De inzichten ondersteunen de CEO, CMO en het productteam bij hun beslissingen.
 - Zehra Aslan  
 - Bahattin Polat  
 
+
 Business Requester: We’RHERE IT Academy  
 
 ---
